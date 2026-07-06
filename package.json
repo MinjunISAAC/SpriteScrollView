@@ -1,0 +1,20 @@
+{
+  "name": "com.gunter.sprite-scroll-view",
+  "version": "1.0.0",
+  "displayName": "Sprite Scroll View",
+  "description": "SpriteRenderer-based horizontal scroll view for Unity — no Canvas required. Supports momentum, snap-to-item, elastic boundary, and a pull-to-detach gesture via IPullable.",
+  "unity": "6000.0",
+  "keywords": [
+    "scroll",
+    "sprite",
+    "2D",
+    "UI",
+    "scrollview",
+    "input"
+  ],
+  "author": {
+    "name": "MinjunISAAC",
+    "url": "https://github.com/MinjunISAAC"
+  },
+  "license": "MIT"
+}
